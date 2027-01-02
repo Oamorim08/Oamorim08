@@ -1,16 +1,62 @@
-## I'm Nicolas Amorim 🐦
+<div align="center">
 
-**`Java back-end developer`**
+# Amorim 🤓⚙️
 
-<h3 align="center">I am currently 17 years old, I am a 2nd year high school student and I have been delving into the world of programming since I was 15 with HTML and CSS classes, when I identified myself in the Back-end area and I delved into the studies of this area so that I could specialize in this role.</h3>
+### `Back-end & Robotics Developer`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/oamorim08" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oamorim08" height="30" width="40" /></a>
-<a href="https://instagram.com/iamtheamorim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iamtheamorim" height="30" width="40" /></a>
+*code adventure, PTR Life.*
+
+[![Me](https://img.shields.io/badge/bio.link-000000%7D?style=for-the-badge&logo=biolink&logoColor=white)](link.me/iamthesabia)
+[![Tiktok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@iamtheamorim)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iamtheamorim)
+
+</div>
+
+---
+
+## `About me`
+
+Hey! I'm **Nicolas Amorim**, a developer passionate about technology, software development and robotics.
+
+My journey in programming started at 15 with HTML and CSS. Since then, I've developed a strong interest in Back-end development, especially Java, while also exploring the world of robotics.
+
+I'm constantly learning, experimenting and building projects to improve my skills and turn ideas into reality.
+
+---
+
+## `⚙️`
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python&theme=dark" />
 </p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,vscode,&theme=dark" />
+</p>
+
+---
+
+## `Contribution 🤓☝🏽`
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=SEU_USUARIO&theme=dark&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+<div align="center">
+
+### "Great things are built one line of code at a time."
+
+**Thanks for visiting my profile!**
+
+</div>
 
 <div align-center>
   
